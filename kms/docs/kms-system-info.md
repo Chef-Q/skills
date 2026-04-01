@@ -1,0 +1,153 @@
+# KMS（Confluence）系统信息（自动探索）
+- 生成时间: 2026-01-12 17:16:25
+- server: https://kms.fineres.com
+- 登录: Basic Auth（KMS_USERNAME / KMS_PASSWORD）
+- 默认空间: DR（3.2 研发测试组）
+- 当前用户: Anner-王敬松 (Anner)
+
+## 常用 URL 规则
+- 页面 webui: `https://kms.fineres.com/pages/viewpage.action?pageId=<pageId>`
+- 页面 REST: `https://kms.fineres.com/rest/api/content/<pageId>`
+- 附件下载（常见）: `https://kms.fineres.com/download/attachments/<pageId>/<filename>`
+
+## 可见空间（截断）
+- `FRBI`: 1.1 Fine+ https://kms.fineres.com/display/FRBI
+- `FR`: 1.收到的分享 https://kms.fineres.com/display/FR
+- `BI`: 2. FineBI https://kms.fineres.com/display/BI
+- `FIN`: 2. FineReport https://kms.fineres.com/display/FIN
+- `tubiao`: 2. FVS&dashboard https://kms.fineres.com/display/tubiao
+- `jiandaoyun`: 2. 简道云 https://kms.fineres.com/display/jiandaoyun
+- `products`: 2. 行业化 https://kms.fineres.com/display/products
+- `24`: 2.4 FineEPM https://kms.fineres.com/display/24
+- `DEC`: 2.FineDecision https://kms.fineres.com/display/DEC
+- `no2`: 3.1  销售组 https://kms.fineres.com/display/no2
+- `project`: 3.1  项目组 https://kms.fineres.com/display/project
+- `31`: 3.1 售前组 https://kms.fineres.com/display/31
+- `international`: 3.1 国际及港澳台业务组 https://kms.fineres.com/display/international
+- `meeting`: 3.1 市场组 https://kms.fineres.com/display/meeting
+- `FRDX`: 3.1 帆软大学 https://kms.fineres.com/display/FRDX
+- `d`: 3.1 数据应用研究院 https://kms.fineres.com/display/d
+- `jiaohu`: 3.2 UED设计团队 https://kms.fineres.com/display/jiaohu
+- `PF`: 3.2 X引擎 https://kms.fineres.com/display/PF
+- `team`: 3.2 产品组 https://kms.fineres.com/display/team
+- `DESIGN`: 3.2 体验设计中心 https://kms.fineres.com/display/DESIGN
+- `support`: 3.2 客户成功&服务 https://kms.fineres.com/display/support
+- `DR`: 3.2 研发测试组 https://kms.fineres.com/display/DR
+- `shijue`: 3.2 视觉组 https://kms.fineres.com/display/shijue
+- `yunying`: 3.2 运营组 https://kms.fineres.com/display/yunying
+- `xz`: 3.3 ISC·行政组 https://kms.fineres.com/display/xz
+- `shangwu`: 3.3 信息化团队 https://kms.fineres.com/display/shangwu
+- `business`: 3.3 商务/法务组 https://kms.fineres.com/display/business
+- `jixiao`: 3.3 跨部门协调组 https://kms.fineres.com/display/jixiao
+- `operation`: 3.4 运维组 https://kms.fineres.com/display/operation
+- `START`: 3.6 知识管理 https://kms.fineres.com/display/START
+- `pangu`: 3.7 盘古实验室 https://kms.fineres.com/display/pangu
+- `Cangjingge`: Fine+藏经阁 https://kms.fineres.com/display/Cangjingge
+- `FRBIDocument`: FRBI文档管理平台 https://kms.fineres.com/display/FRBIDocument
+- `ITR`: ITR https://kms.fineres.com/display/ITR
+- `TC`: TC-文档 https://kms.fineres.com/display/TC
+- `FX`: 一体化平台 https://kms.fineres.com/display/FX
+- `xingxiao`: 产品&行业解决方案行销部 https://kms.fineres.com/display/xingxiao
+- `culture`: 企业文化 https://kms.fineres.com/display/culture
+- `FRSH`: 帆软上海 https://kms.fineres.com/display/FRSH
+- `Teams`: 应用复用中心 https://kms.fineres.com/display/Teams
+- ...（省略 8 个）
+
+## 空间 `DR` 页面样本（前 15 条）
+- `1391546630` 【开发文档】平台日志访问统计折线图支持刷新缓存
+  - space: DR
+  - webui: https://kms.fineres.com/pages/viewpage.action?pageId=1391546630
+  - macros: easymind, expand, jira
+  - flags: ac:link, jira-macro, table
+- `1391546562` 2025年-viveka
+  - space: DR
+  - webui: https://kms.fineres.com/pages/viewpage.action?pageId=1391546562
+  - macros: -
+  - flags: -
+- `1391546510` 任务复盘
+  - space: DR
+  - webui: https://kms.fineres.com/pages/viewpage.action?pageId=1391546510
+  - macros: -
+  - flags: -
+- `1391546271` 2024年-viveka
+  - space: DR
+  - webui: https://kms.fineres.com/pages/viewpage.action?pageId=1391546271
+  - macros: -
+  - flags: -
+- `1391546052` 竞品ai写公式
+  - space: DR
+  - webui: https://kms.fineres.com/pages/viewpage.action?pageId=1391546052
+  - macros: -
+  - flags: attachment, image, table
+- `1391545800` 格式化输出
+  - space: DR
+  - webui: https://kms.fineres.com/pages/viewpage.action?pageId=1391545800
+  - macros: toc
+  - flags: attachment, image
+- `1391545638` 官方插件安全测试-2026
+  - space: DR
+  - webui: https://kms.fineres.com/pages/viewpage.action?pageId=1391545638
+  - macros: jira, toc
+  - flags: ac:link, jira-macro, table
+- `1391545511` REPORT-166759  文件上传校验优化 后端开发文档
+  - space: DR
+  - webui: https://kms.fineres.com/pages/viewpage.action?pageId=1391545511
+  - macros: easy-heading-free, easymind, expand
+  - flags: ac:link, table
+- `1391544790` 20251225 厦门宏发电声总部参观交流笔记
+  - space: DR
+  - webui: https://kms.fineres.com/pages/viewpage.action?pageId=1391544790
+  - macros: toc
+  - flags: image
+- `1391543999` 常见算子瓶颈场景
+  - space: DR
+  - webui: https://kms.fineres.com/pages/viewpage.action?pageId=1391543999
+  - macros: -
+  - flags: -
+- `1391543907` REPORT-167097-[性能] GPU拾取方案研究-Starryi
+  - space: DR
+  - webui: https://kms.fineres.com/pages/viewpage.action?pageId=1391543907
+  - macros: jira
+  - flags: attachment, image, jira-macro, table
+- `1391543310` 低版本ie浏览器预览平台/模板，页面空白
+  - space: DR
+  - webui: https://kms.fineres.com/pages/viewpage.action?pageId=1391543310
+  - macros: jira
+  - flags: ac:link, attachment, jira-macro
+- `667550404` 2023服务平台H1规划
+  - space: support
+  - webui: https://kms.fineres.com/pages/viewpage.action?pageId=667550404
+  - macros: expand, jira
+  - flags: ac:link, attachment, image, jira-macro, sample:jira-macro, table
+- `1286329233` https://work.fineres.com/browse/MUP-3654
+  - space: support
+  - webui: https://kms.fineres.com/pages/viewpage.action?pageId=1286329233
+  - macros: -
+  - flags: attachment, image, sample:jira-url
+- `816389798` 2023-平台复盘-Q2-Rock
+  - space: DR
+  - webui: https://kms.fineres.com/pages/viewpage.action?pageId=816389798
+  - macros: expand, jira, status
+  - flags: ac:link, jira-macro, sample:expand, table
+
+## 常见宏统计（来自样本 storage）
+- `jira`: 6
+- `expand`: 4
+- `toc`: 3
+- `easymind`: 2
+- `easy-heading-free`: 1
+- `status`: 1
+
+## 宏样本页索引（前 5 条）
+- `easy-heading-free`: 1391545511 REPORT-166759  文件上传校验优化 后端开发文档
+- `easymind`: 1391546630 【开发文档】平台日志访问统计折线图支持刷新缓存; 1391545511 REPORT-166759  文件上传校验优化 后端开发文档
+- `expand`: 1391546630 【开发文档】平台日志访问统计折线图支持刷新缓存; 1391545511 REPORT-166759  文件上传校验优化 后端开发文档; 667550404 2023服务平台H1规划; 816389798 2023-平台复盘-Q2-Rock
+- `jira`: 1391546630 【开发文档】平台日志访问统计折线图支持刷新缓存; 1391545638 官方插件安全测试-2026; 1391543907 REPORT-167097-[性能] GPU拾取方案研究-Starryi; 1391543310 低版本ie浏览器预览平台/模板，页面空白; 667550404 2023服务平台H1规划
+- `status`: 816389798 2023-平台复盘-Q2-Rock
+- `toc`: 1391545800 格式化输出; 1391545638 官方插件安全测试-2026; 1391544790 20251225 厦门宏发电声总部参观交流笔记
+
+## 解析覆盖说明（storage→Markdown）
+- 支持：标题/段落/列表/表格/链接/图片/附件/代码块
+- 宏：`code` 转 fenced code；`view-file` 转附件链接；`expand` 转 `<details>`；`toc/children/...` 输出占位提示
+- Jira：检测 `work.fineres.com/browse/KEY-123` 链接并保留为 Markdown 链接
+
